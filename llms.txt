@@ -1,0 +1,14 @@
+# worker-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [worker-kit](https://docs.rs/worker-kit): v?, 
+
+## Docs
+
+- [worker-kit site](https://worker-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/worker-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
