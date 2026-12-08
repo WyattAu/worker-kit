@@ -12,3 +12,11 @@
 - [Source](https://github.com/WyattAu/worker-kit)
 - [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
 - [Estate tools](https://tools.wyattau.com/)
+
+## Related estate sites
+
+- [alertkit](https://alertkit.wyattau.com/): same estate area, Rule-based alerting, extracted from the argus intelligence platform; publishes a
+- [feedkit](https://feedkit.wyattau.com/): same estate area, Normalized open-source feed adapters, extracted from the argus intelligence plat
+- [graphkit](https://graphkit.wyattau.com/): same estate area, Typed link graph with n-hop queries, extracted from the argus intelligence platf
+- [marketdata-kit](https://marketdata-kit.wyattau.com/): same estate area, Market-data adapters (Binance, Alpaca), extracted from the argus intelligence pl
+- [ontokit](https://ontokit.wyattau.com/): same estate area, Entity ontology with provenance, extracted from the argus intelligence platform;
