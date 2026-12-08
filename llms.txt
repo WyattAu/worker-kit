@@ -1,10 +1,10 @@
 # worker-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Periodic job scheduling for Rust services: jittered intervals, graceful drain, breaker-aware failure budgets, optional leader election. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [worker-kit](https://docs.rs/worker-kit): v?, 
+- [worker-kit](https://docs.rs/worker-kit): v0.3.2, Periodic job scheduling for Rust services: jittered intervals, graceful drain, breaker-aware failure budgets, optional leader election
 
 ## Docs
 
