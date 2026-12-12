@@ -1,0 +1,4 @@
+# Toolchain pin: stable, matching the CI (dtolnay/rust-toolchain@stable).
+# Pinned per ADR-0011 (the estate toolchain-pin decision).
+[toolchain]
+channel = "stable"
