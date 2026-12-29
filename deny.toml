@@ -7,6 +7,9 @@ all-features = true
 [advisories]
 version = 2
 yanked = "deny"
+# Dev-only, no upstream fix (verified `cargo tree -e normal --target all -i` empty):
+# 0440 astral-tokio-tar unmaintained, 0441 pin-utils archived, 0543 chrono unmaintained
+ignore = ["RUSTSEC-2026-0440", "RUSTSEC-2026-0441", "RUSTSEC-2026-0543"]
 
 [licenses]
 version = 2
